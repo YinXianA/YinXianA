@@ -1,4 +1,4 @@
-<h2 align="center">hi 我是Zen7hunder 在github游荡中</h2>
+<h2 align="center">hi~我是Zen7hunder，在github游荡的野人</h2>
 
 <p align="center">
   <a href="https://github.com/YinXianA?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-991b1b?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=18181b" alt="探索我的仓库" /></a>
