@@ -28,12 +28,9 @@
 
 <table>
   <tr>
-    <td width="56%" valign="top">
-      <h3>让一句歌词，好好唱完。</h3>
-      <p><a href="https://github.com/xiaotian2333/EchoMusic-Lyrics-WinIsland">EchoMusic-Lyrics-WinIsland</a></p>
-      <p>修复播放进度同步超时后，歌词短暂退回上一句的问题；保留原有的长时间未同步保护。</p>
-      <p>补充 <b>9 项回归测试</b>，修复已合并到维护者的主分支。</p>
-      <p><a href="https://github.com/xiaotian2333/EchoMusic-Lyrics-WinIsland/pull/8">查看 PR #8 →</a></p>
+    <td width="56%" align="center" valign="middle">
+      <p><b><a href="https://github.com/xiaotian2333/EchoMusic-Lyrics-WinIsland">EchoMusic-Lyrics-WinIsland</a></b></p>
+      <p><a href="https://github.com/xiaotian2333/EchoMusic-Lyrics-WinIsland/pull/8">PR #8</a></p>
     </td>
     <td width="44%" align="center" valign="middle">
       <img src="https://github-stats-extended.vercel.app/api?username=YinXianA&show_icons=true&hide_rank=true&hide_border=true&bg_color=09090b&title_color=ef4444&text_color=e4e4e7&icon_color=f87171&border_radius=16&custom_title=GitHub%20Stats&disable_animations=true" width="390" alt="自动更新的 GitHub 公开统计" />
