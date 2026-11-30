@@ -14,14 +14,11 @@
 
 <br />
 
-### 关于这里
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YinXianA/YinXianA/main/assets/heading-contributions.svg" width="100%" alt="最近的一次贡献" />
+</p>
 
-喜欢从实际使用出发，探索开源项目、自动化脚本和能让日常更顺手的小工具。
-
-<br />
-
-### 最近的一次贡献
-
+<div align="center">
 <table>
   <tr>
     <td width="56%" align="center" valign="middle">
@@ -33,12 +30,15 @@
     </td>
   </tr>
 </table>
+</div>
 
 <br />
 
-### 正在接触的工具
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YinXianA/YinXianA/main/assets/heading-tools.svg" width="100%" alt="正在接触的工具" />
+</p>
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python&logoColor=ffffff" alt="Python" />
   <img src="https://img.shields.io/badge/Git-18181b?style=for-the-badge&logo=git&logoColor=ffffff" alt="Git" />
   <img src="https://img.shields.io/badge/Cloudflare-18181b?style=for-the-badge&logo=cloudflare&logoColor=ffffff" alt="Cloudflare" />
@@ -46,13 +46,22 @@
 
 <br />
 
-### 关注与探索
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YinXianA/YinXianA/main/assets/heading-explore.svg" width="100%" alt="关注与探索" />
+</p>
 
-| 项目 | 方向 |
-| --- | --- |
-| [cloud-mail](https://github.com/YinXianA/cloud-mail) | 基于 Cloudflare 的邮箱服务，探索轻量应用的可能性。 |
-| [Quark Auto Check In](https://github.com/YinXianA/Quark_Auto_Check_In) | 自动化日常操作，让重复的小事少一点。 |
-| [kgcheckin](https://github.com/YinXianA/kgcheckin) | 音乐相关的小工具与自动化探索。 |
+<div align="center">
+<table>
+  <thead>
+    <tr><th align="center">项目</th><th align="left">方向</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="center"><a href="https://github.com/YinXianA/cloud-mail">cloud-mail</a></td><td>基于 Cloudflare 的邮箱服务，探索轻量应用的可能性。</td></tr>
+    <tr><td align="center"><a href="https://github.com/YinXianA/Quark_Auto_Check_In">Quark Auto Check In</a></td><td>自动化日常操作，让重复的小事少一点。</td></tr>
+    <tr><td align="center"><a href="https://github.com/YinXianA/kgcheckin">kgcheckin</a></td><td>音乐相关的小工具与自动化探索。</td></tr>
+  </tbody>
+</table>
+</div>
 
 <br />
 
