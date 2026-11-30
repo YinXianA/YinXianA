@@ -1,10 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YinXianA/YinXianA/main/assets/crimson-night.svg" width="100%" alt="黑红白二次元夜景：白发少女、红月与缓缓飘落的花瓣" />
-</p>
-
-<h1 align="center">Zen7hunder</h1>
-
-<p align="center">在代码之外仰望星空，也把日常的小问题认真修好。</p>
+<h2 align="center">hi 我是Zen7hunder 在github游荡中</h2>
 
 <p align="center">
   <a href="https://github.com/YinXianA?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-991b1b?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=18181b" alt="探索我的仓库" /></a>
@@ -50,18 +44,13 @@
   <img src="https://raw.githubusercontent.com/YinXianA/YinXianA/main/assets/heading-explore.svg" width="100%" alt="关注与探索" />
 </p>
 
-<div align="center">
-<table>
-  <thead>
-    <tr><th align="center">项目</th><th align="left">方向</th></tr>
-  </thead>
-  <tbody>
-    <tr><td align="center"><a href="https://github.com/YinXianA/cloud-mail">cloud-mail</a></td><td>基于 Cloudflare 的邮箱服务，探索轻量应用的可能性。</td></tr>
-    <tr><td align="center"><a href="https://github.com/YinXianA/Quark_Auto_Check_In">Quark Auto Check In</a></td><td>自动化日常操作，让重复的小事少一点。</td></tr>
-    <tr><td align="center"><a href="https://github.com/YinXianA/kgcheckin">kgcheckin</a></td><td>音乐相关的小工具与自动化探索。</td></tr>
-  </tbody>
-</table>
-</div>
+<p align="center">
+  <a href="https://github.com/YinXianA/cloud-mail">cloud-mail</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/YinXianA/Quark_Auto_Check_In">Quark Auto Check In</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/YinXianA/kgcheckin">kgcheckin</a>
+</p>
 
 <br />
 
