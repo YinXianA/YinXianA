@@ -16,7 +16,6 @@
 <table>
   <tr>
     <td width="56%" align="center" valign="middle">
-      <p><b><a href="https://github.com/xiaotian2333/EchoMusic-Lyrics-WinIsland">EchoMusic-Lyrics-WinIsland</a></b></p>
       <p><a href="https://github.com/xiaotian2333/EchoMusic-Lyrics-WinIsland/pull/8">PR #8</a></p>
     </td>
     <td width="44%" align="center" valign="middle">
