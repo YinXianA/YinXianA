@@ -11,7 +11,6 @@
 <p align="center">
   <a href="https://github.com/YinXianA?tab=repositories"><img src="https://img.shields.io/badge/仓库-去看看-991b1b?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=18181b" alt="仓库" /></a>
   &nbsp;
-  <a href="https://github.com/YinXianA?tab=followers"><img src="https://img.shields.io/github/followers/YinXianA?label=关注者&style=for-the-badge&color=991b1b&labelColor=18181b&logo=github&logoColor=ffffff" alt="关注者" /></a>
   &nbsp;
   <a href="https://github.com/xiaotian2333/EchoMusic-Lyrics-WinIsland/pull/8"><img src="https://img.shields.io/badge/PR_%238-已合并-991b1b?style=for-the-badge&logo=git&logoColor=ffffff&labelColor=18181b" alt="已合并的 Pull Request" /></a>
 </p>
