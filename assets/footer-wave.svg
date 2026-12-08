@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="120" viewBox="0 0 1280 120" preserveAspectRatio="none" role="img" aria-label="页脚">
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="48%" stop-color="#991b1b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wave)" d="M0 64 C 160 20 280 100 460 64 C 640 28 780 8 960 52 C 1100 86 1180 40 1280 56 L 1280 120 L 0 120 Z"/>
+  <path fill="#f87171" fill-opacity="0.35" d="M0 78 C 180 40 320 108 500 74 C 690 38 840 24 1040 66 C 1160 90 1220 70 1280 74 L 1280 120 L 0 120 Z"/>
+</svg>
